@@ -1,0 +1,17 @@
+Input Asli,Setelah Strip,Harapan,Hasil Sistem,ASCII,Status,Catatan
+A,A,Huruf,Huruf,65,BENAR,Huruf kapital valid
+e,e,Huruf,Huruf,101,BENAR,Huruf kecil valid
+0,0,Angka,Angka,48,BENAR,Edge case: angka nol (0 vs O)
+O,O,Huruf,Huruf,79,BENAR,Edge case: huruf O kapital (O vs 0)
+1,1,Angka,Angka,49,BENAR,Edge case: angka satu (1 vs l)
+l,l,Huruf,Huruf,108,BENAR,Edge case: huruf L kecil (l vs 1)
+4,4,Angka,Angka,52,BENAR,Angka valid
+  B  ,B,Huruf,Huruf,66,BENAR,Uji penanganan whitespace
+"  3
+",3,Angka,Angka,51,BENAR,Uji penanganan spasi dan newline
+@,@,Simbol/Lainnya,Simbol/Lainnya,64,BENAR,Karakter simbol non-alfanumerik
+#,#,Simbol/Lainnya,Simbol/Lainnya,35,BENAR,Karakter simbol
+,,Invalid/Kosong,Invalid/Kosong,,BENAR,Edge case: string kosong
+   ,,Invalid/Kosong,Invalid/Kosong,,BENAR,Edge case: hanya spasi
+A1,A1,Campuran (>1 karakter),Campuran (>1 karakter),"[65, 49]",BENAR,Uji validasi panjang > 1 karakter
+Halo123!,Halo123!,Campuran/Teks,Campuran (>1 karakter),"[72, 97, 108, 111, 49, 50, 51, 33]",BENAR,"Uji ekstraksi huruf, angka, dan simbol"
