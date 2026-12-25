@@ -1,0 +1,9 @@
+dataset_raw/
+dataset_final/train/
+dataset_final/val/
+archive.zip
+archive_1.zip
+outputs/
+__pycache__/
+*.pyc
+.venv/

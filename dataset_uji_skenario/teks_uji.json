@@ -1,0 +1,77 @@
+[
+  {
+    "input": "A",
+    "kategori_harapan": "Huruf",
+    "catatan": "Huruf kapital valid"
+  },
+  {
+    "input": "e",
+    "kategori_harapan": "Huruf",
+    "catatan": "Huruf kecil valid"
+  },
+  {
+    "input": "0",
+    "kategori_harapan": "Angka",
+    "catatan": "Edge case: angka nol (0 vs O)"
+  },
+  {
+    "input": "O",
+    "kategori_harapan": "Huruf",
+    "catatan": "Edge case: huruf O kapital (O vs 0)"
+  },
+  {
+    "input": "1",
+    "kategori_harapan": "Angka",
+    "catatan": "Edge case: angka satu (1 vs l)"
+  },
+  {
+    "input": "l",
+    "kategori_harapan": "Huruf",
+    "catatan": "Edge case: huruf L kecil (l vs 1)"
+  },
+  {
+    "input": "4",
+    "kategori_harapan": "Angka",
+    "catatan": "Angka valid"
+  },
+  {
+    "input": "  B  ",
+    "kategori_harapan": "Huruf",
+    "catatan": "Uji penanganan whitespace"
+  },
+  {
+    "input": "  3\n",
+    "kategori_harapan": "Angka",
+    "catatan": "Uji penanganan spasi dan newline"
+  },
+  {
+    "input": "@",
+    "kategori_harapan": "Simbol/Lainnya",
+    "catatan": "Karakter simbol non-alfanumerik"
+  },
+  {
+    "input": "#",
+    "kategori_harapan": "Simbol/Lainnya",
+    "catatan": "Karakter simbol"
+  },
+  {
+    "input": "",
+    "kategori_harapan": "Invalid/Kosong",
+    "catatan": "Edge case: string kosong"
+  },
+  {
+    "input": "   ",
+    "kategori_harapan": "Invalid/Kosong",
+    "catatan": "Edge case: hanya spasi"
+  },
+  {
+    "input": "A1",
+    "kategori_harapan": "Campuran (>1 karakter)",
+    "catatan": "Uji validasi panjang > 1 karakter"
+  },
+  {
+    "input": "Halo123!",
+    "kategori_harapan": "Campuran/Teks",
+    "catatan": "Uji ekstraksi huruf, angka, dan simbol"
+  }
+]
