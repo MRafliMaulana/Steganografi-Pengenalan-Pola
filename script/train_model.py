@@ -140,7 +140,7 @@ def save_confusion_matrix(y_true, y_pred):
         cm, annot=True, fmt="d", cmap="Blues",
         xticklabels=CLASSES, yticklabels=CLASSES
     )
-    plt.title("Confusion Matrix Data Uji (Test Set: 198 Citra)")
+    plt.title(f"Confusion Matrix Data Uji (Test Set: {len(y_true)} Citra)")
     plt.xlabel("Prediksi Model")
     plt.ylabel("Label Sebenarnya")
     plt.tight_layout()
@@ -263,7 +263,7 @@ def main():
         model, test_loader, criterion
     )
 
-    print(f"\n=== HASIL EVALUASI TEST SET (198 Citra) ===")
+    print(f"\n=== HASIL EVALUASI TEST SET ({len(y_true)} Citra) ===")
     print(f"Test Accuracy : {test_acc * 100:.2f}%")
     print(f"Test Loss     : {test_loss:.4f}\n")
 

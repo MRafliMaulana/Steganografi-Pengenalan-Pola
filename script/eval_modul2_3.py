@@ -74,11 +74,10 @@ def run_stego_evaluation():
     print("=" * 60)
     print("2. PENGUJIAN MODUL STEGANOGRAFI LSB & SERANGAN")
     print("=" * 60)
-    cover_files = sorted((SCENARIO_DIR / "stego_cover").glob("*.png"))
-    cover_path = cover_files[0]
+    cover_path = SCENARIO_DIR / "stego_cover" / "cover_03_cat.png"
     cover_img = Image.open(cover_path)
-
-    secret_msg = "Pengenalan Pola 2026: Pesan rahasia aman di bit LSB!"
+    
+    secret_msg = "Hallo semuanya"
     stego_img, metrics = embed_message_lsb(cover_img, secret_msg)
     stego_out_path = OUTPUT_DIR / "contoh_stego_output.png"
     stego_img.save(stego_out_path, format="PNG")
